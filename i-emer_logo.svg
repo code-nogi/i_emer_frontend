@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="c-clip"><path d="M91.17,81.374l0.006-0.004l-0.139-0.24c-0.068-0.128-0.134-0.257-0.216-0.375l-37.69-65.283c-0.611-1.109-1.776-1.87-3.133-1.87c-1.47,0-2.731,0.887-3.285,2.153l-0.004-0.002L9.312,80.529l0.036,0.021c-0.505,0.618-0.82,1.397-0.82,2.257c0,1.982,1.607,3.59,3.588,3.59h0h75.767v0c1.982,0,3.589-1.607,3.589-3.589C91.472,82.297,91.362,81.814,91.17,81.374z"/></clipPath>
+    <linearGradient id="c-base" x1="8" y1="88" x2="94" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8E1414"/>
+      <stop offset="0.18" stop-color="#C22323"/>
+      <stop offset="0.34" stop-color="#FF3E3E"/>
+      <stop offset="0.40" stop-color="#FF8A7A"/>
+      <stop offset="0.46" stop-color="#FF3E3E"/>
+      <stop offset="0.66" stop-color="#B31E1E"/>
+      <stop offset="0.84" stop-color="#E63232"/>
+      <stop offset="1" stop-color="#7E1212"/>
+    </linearGradient>
+    <filter id="c-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="9" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0.55 0"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#c-clip)">
+    <rect width="100" height="100" fill="url(#c-base)"/>
+    <rect width="100" height="100" filter="url(#c-grain)" opacity="0.3" style="mix-blend-mode:overlay"/>
+    <path fill="none" stroke="#FF6B5C" stroke-opacity="0.3" stroke-width="1" d="M91.17,81.374l0.006-0.004l-0.139-0.24c-0.068-0.128-0.134-0.257-0.216-0.375l-37.69-65.283c-0.611-1.109-1.776-1.87-3.133-1.87c-1.47,0-2.731,0.887-3.285,2.153l-0.004-0.002L9.312,80.529l0.036,0.021c-0.505,0.618-0.82,1.397-0.82,2.257c0,1.982,1.607,3.59,3.588,3.59h0h75.767v0c1.982,0,3.589-1.607,3.589-3.589C91.472,82.297,91.362,81.814,91.17,81.374z"/>
+  </g>
+  <path fill="#E8E8E8" stroke="#FF6B5C" stroke-opacity="0.3" stroke-width="1" d="M50.035,32.235c2.874,0,5.2,2.326,5.2,5.2c0,2.873-2.326,5.13-5.2,5.13c-2.803,0-5.13-2.257-5.13-5.13C44.905,34.561,47.232,32.235,50.035,32.235z M46.94,47.24h6.125c1.16,0,2.1,0.94,2.1,2.1v28.12c0,1.16-0.94,2.1-2.1,2.1H46.94c-1.16,0-2.1-0.94-2.1-2.1V49.34C44.84,48.18,45.78,47.24,46.94,47.24z"/>
+</svg>

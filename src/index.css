@@ -1,0 +1,120 @@
+/* ----------------------------- */
+/* FONT IMPORT                   */
+/* ----------------------------- */
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-ExtraBold.ttf") format("truetype");
+  font-style: normal;
+}
+
+/* ----------------------------- */
+/* VARIABLES                     */
+/* ----------------------------- */
+:root {
+  /*THEME*/
+  color-scheme: light dark;
+  /*FONTS*/
+  font-size: 20px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  /*COLORS*/
+  --color-deep-red: rgba(197, 17, 17, 1);
+  --color-light-red: rgba(255, 62, 62, 1);
+  --color-faded-red: rgba(255, 138, 122, 1);
+  /* --color-green: rgba(14, 173, 105, 1); */
+
+  --color-green: rgba(0, 228, 164, 1);
+  --color-green-faded: rgba(0, 228, 164, 0.3);
+  --color-blue: rgba(34, 116, 165, 1);
+  --color-dark: rgba(38, 48, 68, 1);
+  --color-dark-half-faded: rgba(38, 48, 68, 0.6);
+  --color-dark-faded: rgba(38, 48, 68, 0.2);
+  --color-dark-bg: rgba(38, 48, 68, 0.08);
+  --color-grey: rgba(138, 148, 158, 1);
+  --color-grey-half-faded: rgba(138, 148, 158, 0.6);
+  --color-light: rgba(232, 232, 232, 1);
+  --color-light-half-faded: rgba(232, 232, 232, 0.6);
+  --color-light-faded: rgba(232, 232, 232, 0.4);
+  /*DIMENSIONS*/
+  --body-min-width: 1024px;
+  --icon-height: 1.5rem;
+  /*DURATIONS*/
+  --transition-duration: 0.5s;
+  --animation-duration: 1.5s;
+  --animation-delay: 0.3s;
+}
+
+/* ----------------------------- */
+/* RESET STYLE                   */
+/* ----------------------------- */
+* {
+  padding: 0;
+  margin: 0;
+  margin-block-start: 0;
+  margin-block-end: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  border: none;
+  outline: none;
+  font-family: "Poppins", sans-serif;
+}
+textarea,
+input {
+  border: 0;
+  outline: 0;
+}
+button {
+  background: none;
+  cursor: pointer;
+}
+
+/* ----------------------------- */
+/* GENERAL STYLE                 */
+/* ----------------------------- */
+svg {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+/* ----------------------------- */
+/* HTML & BODY STYLE             */
+/* ----------------------------- */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  color: var(--color-dark);
+  min-width: var(--body-min-width);
+  transition: var(--transition-duration);
+  & .background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -99;
+  }
+  & #root {
+    display: grid;
+    /* grid-template-columns: min(30vw, 18rem) auto; */
+    grid-template-columns: min(25vw, 18rem) auto;
+    grid-template-rows: 13vh auto;
+    row-gap: 0.5cqw;
+  }
+  & main {
+    display: flex;
+    flex-direction: column;
+    gap: 2cqw;
+    margin: 2cqw;
+    width: stretch;
+    backdrop-filter: blur(4px);
+    &.span-2 {
+      grid-row: span 2;
+    }
+  }
+  & h4 {
+    text-decoration: underline;
+  }
+}
