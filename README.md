@@ -27,6 +27,11 @@ MongoDB backend külön részben található (`../backend`).
 - **Node.js 20.19+** vagy **22.12+** (a Vite 8 követelménye)
 - Futó **backend** (alapértelmezésben `http://localhost:1188`)
 
+> **Megjelenés:** a felület **nem reszponzív** — asztali használatra készült,
+> és legalább **1024 px** széles képernyőn javasolt megjeleníteni (ez az
+> `index.css`-ben `--body-min-width: 1024px`-ként van rögzítve). Ennél keskenyebb
+> nézetben a layout elcsúszhat.
+
 ## Telepítés és indítás
 
 ```bash
