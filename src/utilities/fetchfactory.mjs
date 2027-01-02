@@ -6,12 +6,18 @@
 /*-------------------------------*/
 /*FETCH FACTORY                  */
 /*-------------------------------*/
-// A backend saját originje - a feltöltött fájlok (pl. csatolmányok) ehhez
-// képest relatív útvonalon vannak kiszolgálva, nem a frontend originjéhez
-// (localhost:5173) képest.
-// A backend origin Vite környezeti változóból jön (VITE_API_ORIGIN), hogy
-// prod-build-nál ne kelljen kódot módosítani; fejlesztői alapértelmezéssel.
-const API_ORIGIN = import.meta.env.VITE_API_ORIGIN || "http://localhost:1188";
+// A backend saját originje - a feltöltött fájlok (pl. csatolmányok) és az API
+// ehhez képest relatív útvonalon érhetők el.
+// Sorrend:
+//  1. VITE_API_ORIGIN, ha explicit meg van adva (pl. külön backend-domain);
+//  2. dev-ben a külön porton futó backend (localhost:1188);
+//  3. prod-build-ben az azonos origin + a Vite base path (pl. /i_emer),
+//     így al-útvonalas (cPanel/Passenger) deploy esetén is helyes marad.
+const API_ORIGIN =
+  import.meta.env.VITE_API_ORIGIN ||
+  (import.meta.env.DEV
+    ? "http://localhost:1188"
+    : window.location.origin + import.meta.env.BASE_URL.replace(/\/$/, ""));
 const API_URL = `${API_ORIGIN}/api/v1/`;
 
 const fetchfactory = async ({

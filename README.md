@@ -7,7 +7,7 @@ alkalmazás NTLM Windows-integrált azonosítás mögött fut, a jogosultságoka
 backend által küldött CASL-szabályok vezérlik.
 
 Ez a mappa **csak a frontendet** tartalmazza. A hozzá tartozó Node/Express +
-MongoDB backend külön részben található (`../backend`).
+MongoDB backend külön részben található (`https://github.com/code-nogi/i_emer_backend`).
 
 ## Tech stack
 
@@ -47,8 +47,8 @@ A backend elérhetőségét a `VITE_API_ORIGIN` adja meg; ezt a
 [`src/utilities/fetchfactory.mjs`](src/utilities/fetchfactory.mjs) olvassa ki
 (és erre épül a csatolmány-URL és a PPT-export is).
 
-| Változó | Leírás | Alapértelmezés |
-| --- | --- | --- |
+| Változó           | Leírás                      | Alapértelmezés          |
+| ----------------- | --------------------------- | ----------------------- |
 | `VITE_API_ORIGIN` | A backend (API) origin címe | `http://localhost:1188` |
 
 - A `.env` **nem titok**, verziózható. Minta: [`.env.example`](.env.example).
@@ -56,14 +56,14 @@ A backend elérhetőségét a `VITE_API_ORIGIN` adja meg; ezt a
 
 ## NPM scriptek
 
-| Script | Mit csinál |
-| --- | --- |
-| `npm run dev` | Fejlesztői szerver (HMR) |
-| `npm run build` | Produkciós build a `dist/` mappába |
-| `npm run preview` | A build helyi kiszolgálása ellenőrzésre |
-| `npm run lint` | ESLint az egész projekten |
-| `npm test` | Tesztek watch módban (fejlesztéshez) |
-| `npm run test:run` | Tesztek egyszeri futtatása (CI-barát) |
+| Script             | Mit csinál                              |
+| ------------------ | --------------------------------------- |
+| `npm run dev`      | Fejlesztői szerver (HMR)                |
+| `npm run build`    | Produkciós build a `dist/` mappába      |
+| `npm run preview`  | A build helyi kiszolgálása ellenőrzésre |
+| `npm run lint`     | ESLint az egész projekten               |
+| `npm test`         | Tesztek watch módban (fejlesztéshez)    |
+| `npm run test:run` | Tesztek egyszeri futtatása (CI-barát)   |
 
 ## Projektszerkezet
 

@@ -52,7 +52,7 @@ const getLatestComments = async () => {
     param: "",
     input: null,
     subject,
-    emptyResult: 0,
+    emptyResult: [],
   });
   if (commentResponse.status === "error")
     throw new Error(commentResponse.message);
@@ -65,17 +65,6 @@ const createComment = async (formData) => {
     subject,
     formData,
   });
-  /*   const commentResponse = await fetchfactory({
-    collection: "comments",
-    method: "post",
-    param: "",
-    input: formData,
-    subject: "hozzászólás",
-    emptyResult: null,
-  });
-  if (commentResponse.status === "error")
-    throw new Error(commentResponse.message);
-  return commentResponse.output; */
 };
 
 const updateComment = async (commentId, formData) => {
@@ -85,17 +74,6 @@ const updateComment = async (commentId, formData) => {
     formData,
     documentId: commentId,
   });
-  /*   const commentResponse = await fetchfactory({
-    collection: "comments",
-    method: "patch",
-    param: commentId,
-    input: formData,
-    subject: "hozzászólás",
-    emptyResult: null,
-  });
-  if (commentResponse.status === "error")
-    throw new Error(commentResponse.message);
-  return commentResponse.output; */
 };
 
 const cancelComment = async (commentId) => {
@@ -104,17 +82,6 @@ const cancelComment = async (commentId) => {
     subject,
     documentId: commentId,
   });
-  /*   const commentResponse = await fetchfactory({
-    collection: "comments",
-    method: "patch",
-    param: commentId,
-    input: { isCancelled: true },
-    subject: "hozzászólás",
-    emptyResult: null,
-  });
-  if (commentResponse.status === "error")
-    throw new Error(commentResponse.message);
-  return commentResponse.output; */
 };
 
 /* ----------------------------- */

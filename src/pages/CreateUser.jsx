@@ -53,14 +53,12 @@ const CreateUser = () => {
 
   const onSubmit = (formData) => {
     create({
-      formData: {
-        username: formData.username,
-        lastname: formData.lastName,
-        firstname: formData.firstName,
-        ...(formData.middleName && { middlename: formData.middleName }),
-        rank: formData.rank,
-        role: formData.role,
-      },
+      username: formData.username,
+      lastname: formData.lastName,
+      firstname: formData.firstName,
+      ...(formData.middleName && { middlename: formData.middleName }),
+      rank: formData.rank,
+      role: formData.role,
     });
   };
 

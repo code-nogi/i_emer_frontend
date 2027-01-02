@@ -161,7 +161,10 @@ const router = createBrowserRouter([
       },
     ],
   },
-]);
+], {
+  // A Vite base-ből (pl. /i_emer/) származó router-prefix; dev-ben "/".
+  basename: import.meta.env.BASE_URL.replace(/\/$/, "") || "/",
+});
 
 /* ----------------------------- */
 /* COMPONENT                     */
