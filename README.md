@@ -9,6 +9,8 @@ backend által küldött CASL-szabályok vezérlik.
 Ez a mappa **csak a frontendet** tartalmazza. A hozzá tartozó Node/Express +
 MongoDB backend külön részben található (`https://github.com/code-nogi/i_emer_backend`).
 
+Az alkalmazás élő demo-ja az alábbi linken található: `https://hunmetdataapi.hu/i_emer`
+
 ## Tech stack
 
 - **React 19** (ref-as-prop, React Compiler-barát — `eslint-plugin-react-hooks` v7)
